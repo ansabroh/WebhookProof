@@ -1,0 +1,5 @@
+integration: billing-ledger
+handler: payment_received
+retry_limit: 2
+deduplicate_by: event_id
+business_effect: invoice marked paid once
