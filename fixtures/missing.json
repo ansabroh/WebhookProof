@@ -1,0 +1,1 @@
+{"config":"integration: billing-ledger\nhandler: payment_received\nretry_limit: 2\ndeduplicate_by: event_id\nbusiness_effect: invoice marked paid once\n","policy_hash":"680537ffd9210a9fbc9fc392b634441ab87d559566f3e563a16ffd8d378b5620","records":[],"version":1}

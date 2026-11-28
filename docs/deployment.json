@@ -1,0 +1,9 @@
+{
+  "status": "AWAITING_DEPLOYMENT_AUTHORIZATION",
+  "contract_address": null,
+  "chain_id": null,
+  "deployment_transaction": null,
+  "explorer_url": null,
+  "live_consensus_verified": false,
+  "reason": "Automatic approval review rejected the connected-wallet deployment action; no transaction was submitted."
+}
